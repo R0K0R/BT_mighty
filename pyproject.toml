@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bt-mighty"
+version = "0.1.0"
+description = "Bluetooth mesh multiplayer 마이티 (Mighty) card game"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = []
+
+[project.scripts]
+bt-mighty = "bt_mighty.main:main"
+
+[tool.setuptools.packages.find]
+include = ["bt_mighty*"]
